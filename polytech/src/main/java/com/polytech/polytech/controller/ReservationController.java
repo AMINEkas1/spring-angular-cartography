@@ -1,8 +1,9 @@
-package com.capgemi.boitelivres.controller;
+package com.polytech.polytech.controller;
 
-import com.capgemi.boitelivres.dto.ReservationRequestDto;
-import com.capgemi.boitelivres.dto.ReservationResponseDto;
-import com.capgemi.boitelivres.service.ReservationService;
+
+import com.polytech.polytech.dto.ReservationRequestDto;
+import com.polytech.polytech.dto.ReservationResponseDto;
+import com.polytech.polytech.service.ReservationService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;

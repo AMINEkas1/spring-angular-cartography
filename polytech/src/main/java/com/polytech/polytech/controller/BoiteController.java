@@ -1,8 +1,8 @@
-package com.capgemi.boitelivres.controller;
+package com.polytech.polytech.controller;
 
-import com.capgemi.boitelivres.dto.BoiteRequestDto;
-import com.capgemi.boitelivres.dto.BoiteResponseDto;
-import com.capgemi.boitelivres.service.BoiteService;
+import com.polytech.polytech.dto.BoiteRequestDto;
+import com.polytech.polytech.dto.BoiteResponseDto;
+import com.polytech.polytech.service.BoiteService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;

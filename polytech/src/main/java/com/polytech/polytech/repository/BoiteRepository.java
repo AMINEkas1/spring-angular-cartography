@@ -1,6 +1,6 @@
-package com.capgemi.boitelivres.repository;
+package com.polytech.polytech.repository;
 
-import com.capgemi.boitelivres.entity.Boite;
+import com.polytech.polytech.entity.Boite;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

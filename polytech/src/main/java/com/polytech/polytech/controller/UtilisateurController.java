@@ -1,10 +1,10 @@
-package com.capgemi.boitelivres.controller;
+package com.polytech.polytech.controller;
 
-import com.capgemi.boitelivres.dto.UtilisateursRequestDto;
-import com.capgemi.boitelivres.dto.UtilisateursResponseDto;
-import com.capgemi.boitelivres.entity.Utilisateur;
-import com.capgemi.boitelivres.mapper.Utilisateursmapper;
-import com.capgemi.boitelivres.service.UtilisateurService;
+import com.polytech.polytech.dto.UtilisateursRequestDto;
+import com.polytech.polytech.dto.UtilisateursResponseDto;
+import com.polytech.polytech.entity.Utilisateur;
+import com.polytech.polytech.mapper.Utilisateursmapper;
+import com.polytech.polytech.service.UtilisateurService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
