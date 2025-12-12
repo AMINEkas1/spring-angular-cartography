@@ -1,0 +1,31 @@
+package com.polytech.polytech.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ReservationRequestDto {
+    private Long utilisateurId;
+    private Long boiteId;
+
+    public Long getBoiteId() {
+        return boiteId;
+    }
+
+    public void setBoiteId(Long boiteId) {
+        this.boiteId = boiteId;
+    }
+
+    public Long getUtilisateurId() {
+        return utilisateurId;
+    }
+
+    public void setUtilisateurId(Long utilisateurId) {
+        this.utilisateurId = utilisateurId;
+    }
+
+
+}

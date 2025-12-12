@@ -33,6 +33,9 @@ public class Coordonnees {
 
 
 
+    public Long getIdentifiant() {
+        return id;
+    }
 
 
 }

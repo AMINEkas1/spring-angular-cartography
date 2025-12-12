@@ -17,8 +17,8 @@ import java.util.List;
 public class UtilisateurController {
     public UtilisateurService utilisateurService;
     @Autowired
-    public UtilisateurController(UtilisateurService utilisateurService) {
-        this.utilisateurService = utilisateurService;
+    public UtilisateurController(UtilisateurService utilisateurServic) {
+        this.utilisateurService = utilisateurServic;
     }
     @GetMapping("/{id}")
     public ResponseEntity<UtilisateursResponseDto> getutilisateur(@PathVariable Long id){
