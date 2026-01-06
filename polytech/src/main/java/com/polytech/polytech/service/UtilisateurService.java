@@ -24,7 +24,7 @@ public class UtilisateurService {
     }
 
     public UtilisateursResponseDto getutilisateurparId(Long id) {
-        if (repo.existsById(id)) {
+        if (!repo.existsById(id)) {
             throw new UtilisateurInexistantException("Utilisateur inexistant dans le system" + id);
         }
         Utilisateur user = repo.findById(id).get();
@@ -34,7 +34,8 @@ public class UtilisateurService {
 
     public List<UtilisateursResponseDto> getallutilisateurs() {
         List<Utilisateur> utilisateurs = repo.findAll();
-        List<UtilisateursResponseDto> utilisateursResponseDtos = utilisateurs.stream().map(Utilisateursmapper::toDTO).collect(Collectors.toList());
+        List<UtilisateursResponseDto> utilisateursResponseDtos = utilisateurs.stream().map(Utilisateursmapper::toDTO)
+                .collect(Collectors.toList());
         return utilisateursResponseDtos;
     }
 
@@ -46,7 +47,8 @@ public class UtilisateurService {
 
     public UtilisateursResponseDto updateuser(Long id, UtilisateursRequestDto utilisateursRequestDto) {
 
-        Utilisateur user = repo.findById(id).orElseThrow(() -> new UtilisateurInexistantException("Utilisateur inexistant"));
+        Utilisateur user = repo.findById(id)
+                .orElseThrow(() -> new UtilisateurInexistantException("Utilisateur inexistant"));
         user.setNom(utilisateursRequestDto.getNom());
         user.setPrenom(utilisateursRequestDto.getPrenom());
         user.setMail(utilisateursRequestDto.getMail());
@@ -63,3 +65,5 @@ public class UtilisateurService {
         repo.delete(user);
     }
 }
+
+
