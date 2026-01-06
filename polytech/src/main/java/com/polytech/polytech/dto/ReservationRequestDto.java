@@ -10,6 +10,7 @@ import lombok.NoArgsConstructor;
 public class ReservationRequestDto {
     private Long utilisateurId;
     private Long boiteId;
+    private Integer reservation;
 
     public Long getBoiteId() {
         return boiteId;
@@ -27,5 +28,11 @@ public class ReservationRequestDto {
         this.utilisateurId = utilisateurId;
     }
 
+    public Integer getReservation() {
+        return reservation;
+    }
 
+    public void setReservation(Integer reservation) {
+        this.reservation = reservation;
+    }
 }

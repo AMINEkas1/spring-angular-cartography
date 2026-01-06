@@ -12,12 +12,12 @@ public class Reservation {
     private ReservationId id;
 
     @ManyToOne
-    @MapsId("utilisateurId") // Maps the utilisateurId field of ReservationId
+    @MapsId("utilisateurId")
     @JoinColumn(name = "utilisateur_id", nullable = false)
     private Utilisateur utilisateur;
 
     @ManyToOne
-    @MapsId("boiteId") // Maps the boiteId field of ReservationId
+    @MapsId("boiteId")
     @JoinColumn(name = "boite_id", nullable = false)
     private Boite boite;
 

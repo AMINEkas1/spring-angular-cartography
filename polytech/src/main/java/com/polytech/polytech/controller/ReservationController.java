@@ -19,13 +19,31 @@ public class ReservationController {
     public ReservationController(ReservationService reservationService) {
         this.reservationService = reservationService;
     }
+
     @GetMapping
     public List<ReservationResponseDto> getAllReservations() {
         return reservationService.getallReservations();
     }
+
     @PostMapping
     public ReservationResponseDto createReservation(@RequestBody ReservationRequestDto dto) {
         return reservationService.createReservation(dto);
+    }
+
+    @PutMapping("/{utilisateurId}/{boiteId}")
+    public ReservationResponseDto updateReservation(
+            @PathVariable Long utilisateurId,
+            @PathVariable Long boiteId,
+            @RequestBody ReservationRequestDto dto) {
+        return reservationService.updateReservation(utilisateurId, boiteId, dto);
+    }
+
+    @DeleteMapping("/{utilisateurId}/{boiteId}")
+    public ResponseEntity<Void> deleteReservation(
+            @PathVariable Long utilisateurId,
+            @PathVariable Long boiteId) {
+        reservationService.deleteReservation(utilisateurId, boiteId);
+        return ResponseEntity.noContent().build();
     }
 
 }

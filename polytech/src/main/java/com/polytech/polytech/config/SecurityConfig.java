@@ -1,4 +1,4 @@
-package com.capgemi.boitelivres.config;
+package com.polytech.polytech.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
