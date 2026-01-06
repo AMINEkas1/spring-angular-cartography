@@ -13,7 +13,7 @@ public class ReservationMapper {
         reservation.setId(new ReservationId(dto.getUtilisateurId(), dto.getBoiteId()));
         reservation.setUtilisateur(utilisateur);
         reservation.setBoite(boite);
-        reservation.setReservation(1);
+        reservation.setReservation(dto.getReservation() != null ? dto.getReservation() : 1);
         return reservation;
     }
 
@@ -26,3 +26,5 @@ public class ReservationMapper {
     }
 
 }
+
+
