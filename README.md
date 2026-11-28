@@ -35,39 +35,6 @@ Plateforme web fullstack d'affichage, de filtrage et d'exploitation de données 
 - **Programmation Réactive :** Gestion des appels HTTP asynchrones et des flux d'événements utilisateurs via **RxJS** (`Observable`, opérateurs de transformation et de filtrage).
 - **Cartographie :** Intégration de **Leaflet** pour le rendu cartographique et l'interaction avec les marqueurs et couches GeoJSON.
 
-```text
-gis-cartography-platform/
-├── backend/                     # API REST Spring Boot
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/.../
-│   │   │   │   ├── controller/  # Endpoints REST
-│   │   │   │   ├── service/     # Logique métier et traitements géographiques
-│   │   │   │   ├── dto/         # Objets de transfert (isolation des données)
-│   │   │   │   ├── model/       # Entités du domaine
-│   │   │   │   └── repository/  # Accès aux données
-│   │   │   └── resources/       # Configuration application.properties / application.yml
-│   │   └── test/                # Tests unitaires et d'intégration
-│   └── pom.xml
-└── frontend/                    # Application SPA Angular 17
-    ├── src/
-    │   ├── app/
-    │   │   ├── components/      # Composants carte Leaflet, filtres, panneaux de détails
-    │   │   ├── services/        # Services HTTP (HttpClient + RxJS)
-    │   │   └── models/          # Interfaces TypeScript alignées sur les DTOs
-    │   └── environments/
-    └── package.json
-```
-
----
-
-##  Contributions Principales (Amine KASSEMI)
-
-- Conception et structuration de l'**API REST Spring Boot** avec mise en place des **DTOs** pour découpler le modèle interne de l'API publique.
-- Développement des services et composants **Angular 17** en **TypeScript**, assurant la consommation asynchrone des flux de données via **RxJS**.
-- Intégration et paramétrage de la carte interactive **Leaflet** (affichage dynamique des entités géographiques et gestion des interactions utilisateur).
-
----
 
 ##  Installation & Démarrage Rapide
 
