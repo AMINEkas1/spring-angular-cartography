@@ -1,4 +1,4 @@
-# 🗺️ Système Cartographique Client-Serveur — Visualisation Géographique Interactive
+#  Système Cartographique Client-Serveur — Visualisation Géographique Interactive
 
 ![Java](https://img.shields.io/badge/Java_17+-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
@@ -14,7 +14,7 @@ Plateforme web fullstack d'affichage, de filtrage et d'exploitation de données 
 
 ---
 
-## ✨ Fonctionnalités Principales
+##  Fonctionnalités Principales
 
 - **Carte Interactive Dynamique (Leaflet) :** Affichage fluide de points d'intérêt, zones géographiques et calques cartographiques avec navigation zoom/pan et info-bulles détaillées.
 - **Filtrage & Recherche Spatiale :** Sélection multicritère des entités géographiques et mise à jour réactive de l'affichage sans rechargement de page.
@@ -23,7 +23,7 @@ Plateforme web fullstack d'affichage, de filtrage et d'exploitation de données 
 
 ---
 
-## 🛠️ Stack Technique & Architecture
+##  Stack Technique & Architecture
 
 ### Backend — Java / Spring Boot
 - **Framework :** Spring Boot (Spring Web, Spring Data)
@@ -61,7 +61,7 @@ gis-cartography-platform/
 
 ---
 
-## 👨‍💻 Contributions Principales (Amine KASSEMI)
+##  Contributions Principales (Amine KASSEMI)
 
 - Conception et structuration de l'**API REST Spring Boot** avec mise en place des **DTOs** pour découpler le modèle interne de l'API publique.
 - Développement des services et composants **Angular 17** en **TypeScript**, assurant la consommation asynchrone des flux de données via **RxJS**.
@@ -69,7 +69,7 @@ gis-cartography-platform/
 
 ---
 
-## 🚀 Installation & Démarrage Rapide
+##  Installation & Démarrage Rapide
 
 ### Prérequis
 - **Java JDK 17+** et **Maven 3.8+**
